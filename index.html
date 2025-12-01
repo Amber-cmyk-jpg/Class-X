@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Class 10 Quiz</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<header style="text-align: center;">
+			<h1>Class 10 — Quiz App</h1>
+			<p>Select a chapter and try the quiz. Each chapter contains 10 questions.</p>
+		</header>
+
+		<main style="margin-top: 100px;">
+     <section id="setup">
+    <label>Choose chapter:</label>
+    <select id="chapterSelect"></select>
+
+    <label>Your name:</label>
+    <input id="studentName" type="text" placeholder="Enter your name" />
+
+    <button id="startBtn">Start Quiz</button>
+
+    <div id="highscoreContainer"></div>
+    <div id="leaderboardContainer"></div>
+</section>
+		
+	  
+	  <section id="quiz" class="hidden">
+				<div id="progress">Question <span id="currentNum">1</span> / <span id="totalNum">10</span></div>
+				<div id="questionCard">
+					<h2 id="questionText">Question text</h2>
+					<div id="options"></div>
+				</div>
+
+				<div class="controls">
+					<button id="nextBtn" disabled>Next</button>
+					<button id="quitBtn">Quit</button>
+				</div>
+			</section>
+
+			<section id="results" class="hidden">
+				<h2>Results</h2>
+				<p id="scoreText"></p>
+				<button id="restartBtn">Back to Chapters</button>
+				<div id="review"></div>
+				<h3>Leaderboard</h3>
+				<div id="leaderboardResults"></div>
+			</section>
+		</main>
+
+		<footer style="margin-top: 110px; text-align: center"; >
+			<small>Built for Class 10 — 7 chapters × 10 questions each (placeholders). Replace questions in <code>questions.js</code>.</small>
+		</footer>
+
+		<script src="questions.js"></script>
+		<script src="script.js"></script>
+	</body>
+</html>
